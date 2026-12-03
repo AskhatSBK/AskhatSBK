@@ -6,19 +6,6 @@
 [![Email](https://img.shields.io/badge/Email-24292F?style=flat-square&logo=maildotru&logoColor=white)](mailto:askhatsbk@gmail.com)
 [![Telegram](https://img.shields.io/badge/Telegram-24292F?style=flat-square&logo=telegram&logoColor=white)](https://t.me/say_bite_khan)
 
----
-
-### About
-
-I build LLM systems end to end: from fine-tuning and document pipelines to GPU serving and the infrastructure that keeps them running.
-
-- **LLM fine-tuning** — LoRA / QLoRA adaptation for low-resource languages (Uzbek, Kazakh), quantization to cut memory and inference cost
-- **Document AI** — OCR pipelines for PDFs and scans (dots.ocr) feeding LLM-based data extraction
-- **RAG & agents** — retrieval-augmented agents over vector databases, tuned embedding retrieval
-- **Model serving** — high-throughput inference with vLLM and SGLang on bare-metal GPUs and RunPod Serverless
-- **GPU infrastructure** — air-gapped clusters, NVIDIA Xid diagnostics, storage and resource optimisation
-- **Privacy & compliance** — PII masking, audit trails and GDPR-ready data handling
-
 ### Technical stack
 
 | | |
